@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 漫剧前期制片"
+  short_description: "为抖音红果真人漫剧生成剧本分镜Image2提示词与Grok手动交接卡"
+  default_prompt: "Use $ai-motion-drama-preproduction to plan a 75-second 9:16 AI motion-drama pilot."
